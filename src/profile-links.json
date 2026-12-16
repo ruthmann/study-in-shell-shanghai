@@ -158,5 +158,17 @@
       "label": "Mall · address and information",
       "url": "https://www.kerryprops.com/en/property-details/79/kerry-parkside-pudong"
     }
+  ],
+  "benzhou": [
+    {
+      "label": "Benzhou Bespoke",
+      "url": "https://www.benzhoubespoke.com/en/"
+    }
+  ],
+  "cucinelli": [
+    {
+      "label": "Brunello Cucinelli · China stores",
+      "url": "https://shop.brunellocucinelli.cn/zh-cn/findboutiques"
+    }
   ]
 }

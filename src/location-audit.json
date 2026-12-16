@@ -999,6 +999,65 @@
         }
       ],
       "floorEvidence": "Collector confirms both stores on Level 1, 28 October 2026."
+    },
+    {
+      "id": "benzhou",
+      "checked": "2026-12-16",
+      "position": {
+        "datum": "unresolved"
+      },
+      "displayOnMap": false,
+      "precision": "published-address",
+      "pinLabel": "Verified shop address · use Amap for directions",
+      "notes": "The shop address is published by Benzhou and distinct from the Jiading workshop. A precise map pin has not been verified.",
+      "overrides": {
+        "street": "Room 112, 90-1 Nanyang Road (at Xikang Road), Jing’an",
+        "zh": "上海市静安区南阳路90-1号112室（西康路口） 本舟定制",
+        "phone": "+86 138 1788 7660",
+        "hours": "Listed 09:30–21:00; confirm fitting availability"
+      },
+      "sources": [
+        {
+          "label": "Benzhou · Jing’an shop and Jiading workshop",
+          "url": "https://www.benzhoubespoke.com/zh/contact/"
+        },
+        {
+          "label": "Benzhou · custom fitting process",
+          "url": "https://www.benzhoubespoke.com/en/customized/process/"
+        }
+      ]
+    },
+    {
+      "id": "cucinelli",
+      "checked": "2026-12-16",
+      "position": {
+        "datum": "BD09MC",
+        "x": 13520991.27,
+        "y": 3640839.47
+      },
+      "precision": "shared-mall",
+      "pinLabel": "Shared Plaza 66 mall pin · head to B1",
+      "notes": "The map marks Plaza 66, not the boutique entrance. The brand’s mainland directory lists the flagship under B150A & W101; go to B1 for the shoe selection.",
+      "overrides": {
+        "street": "B1, Plaza 66 flagship (B150A / W101), 1266 Nanjing West Road, Jing’an",
+        "zh": "上海市静安区南京西路1266号 上海恒隆广场B1 Brunello Cucinelli（旗舰店 B150A / W101）",
+        "phone": null,
+        "hours": "Confirm current boutique hours in the store directory"
+      },
+      "sources": [
+        {
+          "label": "Brunello Cucinelli · official China boutique directory",
+          "url": "https://shop.brunellocucinelli.cn/zh-cn/findboutiques"
+        },
+        {
+          "label": "Hang Lung · Plaza 66 Pavilion flagship opening",
+          "url": "https://www.hanglung.com/en-us/media/press-releases/2026/20261123"
+        },
+        {
+          "label": "OpenStreetMap · Plaza 66 building",
+          "url": "https://www.openstreetmap.org/way/10692949"
+        }
+      ]
     }
   ],
   "targetedReview": {

@@ -853,5 +853,37 @@
         "url": "https://www.crispi.it/en"
       }
     ]
+  },
+  {
+    "id": "benzhou",
+    "name": "Benzhou Bespoke 本舟定制",
+    "zh": "上海市静安区南阳路90-1号112室（西康路口） 本舟定制",
+    "cat": "benchmade",
+    "lat": null,
+    "lon": null,
+    "addr": "Room 112, 90-1 Nanyang Road (at Xikang Road), Jing’an",
+    "note": "A streetfront fitting shop for a Shanghai shoemaker founded in 1999. Compare leather swatches and sample shoes, and ask about standard-size made-to-order versus measured bespoke and its fitting process. The shoemaking workshop is a separate address in Jiading; also listed in Factory history.",
+    "tags": [
+      "本舟定制",
+      "Bespoke",
+      "Made to order",
+      "Leather swatches"
+    ]
+  },
+  {
+    "id": "cucinelli",
+    "name": "Brunello Cucinelli — Plaza 66 B1",
+    "zh": "上海市静安区南京西路1266号 上海恒隆广场B1 Brunello Cucinelli（旗舰店 B150A / W101）",
+    "cat": "benchmade",
+    "lat": null,
+    "lon": null,
+    "addr": "B1, Plaza 66 flagship (B150A / W101), 1266 Nanjing West Road, Jing’an",
+    "note": "Go to the B1 section of the Plaza 66 flagship. This is the branch the collector singles out for the depth, size range and quality of its shoe selection. Compare the footwear in person and confirm your size before making a dedicated trip. Pair it with John Lobb in the same mall.",
+    "tags": [
+      "Brunello Cucinelli",
+      "Plaza 66",
+      "恒隆广场",
+      "Italian footwear"
+    ]
   }
 ]
