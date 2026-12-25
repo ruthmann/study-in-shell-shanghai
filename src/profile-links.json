@@ -111,12 +111,6 @@
       "url": "https://www.doeshanghai.com/"
     }
   ],
-  "doeh": [
-    {
-      "label": "Website · currently password-protected",
-      "url": "https://www.doeshanghai.com/"
-    }
-  ],
   "mandom": [
     {
       "label": "Instagram",
@@ -170,5 +164,18 @@
       "label": "Brunello Cucinelli · China stores",
       "url": "https://shop.brunellocucinelli.cn/zh-cn/findboutiques"
     }
-  ]
+  ],
+  "ziggy": [
+    {
+      "label": "Official boutique",
+      "url": "https://ziggychen.com/pages/depository-shanghai"
+    }
+  ],
+  "dreambox": [
+    {
+      "label": "Official website",
+      "url": "https://dreamboxshoes.com/"
+    }
+  ],
+  "sanpomodoro": []
 }

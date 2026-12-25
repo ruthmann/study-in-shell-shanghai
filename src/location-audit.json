@@ -565,7 +565,7 @@
     },
     {
       "id": "doet",
-      "checked": "2026-10-07",
+      "checked": "2026-12-25",
       "position": {
         "datum": "GCJ02",
         "lat": 31.22356,
@@ -573,7 +573,7 @@
       },
       "precision": "shop",
       "pinLabel": "Mapped shop · No. 78 Tongren Road",
-      "notes": "Setinn’s linked Google Maps China shop coordinate, converted from GCJ-02 to WGS84. The address is independently corroborated by Goldwin. Cross-checked against Baidu’s independently mapped numbered street address.",
+      "notes": "Tongren Road is the remaining Shanghai DOE location following the Hubin Road closure.",
       "overrides": {
         "street": "78 Tongren Road, Jing’an",
         "zh": "上海市静安区铜仁路78号"
@@ -582,28 +582,6 @@
         {
           "label": "Baidu Maps · 铜仁路78号",
           "url": "https://map.baidu.com/mobile/webapp/place/detail/qt=s&wd=%E4%B8%8A%E6%B5%B7%20DOE%20%E9%93%9C%E4%BB%81%E8%B7%AF78%E5%8F%B7&c=289&searchFlag=bigBox&version=5&exptype=dep/i=0&showall=1&pos=0&da_ref=listclk&da_qrtp=41&da_adtp=&da_log=&da_adquery=上海 doe 铜仁路78号&da_adtitle=铜仁路78号&da_adindus="
-        }
-      ]
-    },
-    {
-      "id": "doeh",
-      "checked": "2026-10-07",
-      "position": {
-        "datum": "WGS84",
-        "lat": 31.2222489,
-        "lon": 121.4735589
-      },
-      "precision": "shop",
-      "pinLabel": "Mapped shop · L1-W09, Hubin Road",
-      "notes": "Direct OpenStreetMap DOE shop/café node at 168 Hubin Road, with matching phone number. Replaces the earlier generic road anchor; already WGS84.",
-      "overrides": {
-        "street": "L1-W09, 168 Hubin Road, Huangpu",
-        "zh": "上海市黄浦区湖滨路168号 L1-W09"
-      },
-      "sources": [
-        {
-          "label": "OpenStreetMap · mapped building / address",
-          "url": "https://www.openstreetmap.org/node/13588916401"
         }
       ]
     },
@@ -625,7 +603,7 @@
         "hours": "Map listing: daily 10:00–22:00; reconfirm",
         "phone": null,
         "warning": null,
-        "description": "The Xintiandi branch of Culture Matters offers another way into Shanghai’s canvas-shoe culture, with Feiyue at the center. Find it on B1 of Xintiandi Style at 245 Madang Road, then continue north towards DOE on Hubin Road and Rivets at Dongtai Li. Choose this branch or Wulumuqi Middle Road if you want a single Culture Matters visit; ask which styles and sizes are available here.",
+        "description": "The Xintiandi branch of Culture Matters offers another way into Shanghai’s canvas-shoe culture, with Feiyue at the center. Find it on B1 of Xintiandi Style at 245 Madang Road, then continue towards Rivets at Dongtai Li. Choose this branch or Wulumuqi Middle Road if you want a single Culture Matters visit; ask which styles and sizes are available here.",
         "evidence": "Baidu Maps currently lists Culture Matters (翠湖天地店) at 245 Madang Road, Xintiandi Style B1, with visitor reviews dated 24 March 2025 and 30 June 2026. CMShanghai announced B115 in 2017; current exact unit is not independently confirmed, so only B1 is published. SmartShanghai’s first-floor entry conflicts with both and is not used for the floor."
       },
       "sources": [
@@ -1058,6 +1036,92 @@
           "url": "https://www.openstreetmap.org/way/10692949"
         }
       ]
+    },
+    {
+      "id": "ziggy",
+      "checked": "2026-12-25",
+      "position": {
+        "datum": "BD09MC",
+        "x": 13521118.19,
+        "y": 3638213.27
+      },
+      "precision": "shared-address",
+      "pinLabel": "Shared address anchor · 74 Taiyuan Road",
+      "notes": "Official address matches the Autumn Sonata address. The map uses the existing address anchor, not a surveyed entrance.",
+      "overrides": {
+        "street": "74 Taiyuan Road, Xuhui",
+        "zh": "上海市徐汇区太原路74号 ZIGGY CHEN 拙舖",
+        "phone": "+86 21 5459 1527",
+        "hours": "Official listing: daily 13:00–21:00",
+        "warning": null
+      },
+      "sources": [
+        {
+          "label": "Ziggy Chen · official Depository address and hours",
+          "url": "https://ziggychen.com/pages/depository-shanghai"
+        },
+        {
+          "label": "Autumn Sonata and Ziggy Chen · historically adjacent spaces",
+          "url": "https://www.sohu.com/a/433702980_663226"
+        }
+      ]
+    },
+    {
+      "id": "dreambox",
+      "checked": "2026-12-25",
+      "position": {
+        "datum": "unresolved"
+      },
+      "displayOnMap": false,
+      "precision": "published-address",
+      "pinLabel": "Verified shop address · use Amap for directions",
+      "notes": "Official maker site lists the Shanghai flagship address. Exact geographic pin not independently verified.",
+      "overrides": {
+        "street": "158 Xinle Road, Xuhui",
+        "zh": "上海市徐汇区新乐路158号 DREAMBOX 钧博",
+        "hours": "Confirm current boutique hours",
+        "phone": null,
+        "warning": null
+      },
+      "sources": [
+        {
+          "label": "DREAMBOX · official Shanghai store and collection",
+          "url": "https://dreamboxshoes.com/"
+        },
+        {
+          "label": "DREAMBOX · washed footwear flagship profile",
+          "url": "https://www.nxfrb.com/archives/153143"
+        }
+      ]
+    },
+    {
+      "id": "sanpomodoro",
+      "checked": "2026-12-25",
+      "position": {
+        "datum": "BD09MC",
+        "x": 13514182.13,
+        "y": 3640813.09
+      },
+      "precision": "shared-address",
+      "pinLabel": "Shared GentleMaker venue anchor · 629 Zhongjiang Road",
+      "notes": "The collector confirms San Pomodoro uses this address; existing venue anchor, not a separate surveyed entrance.",
+      "overrides": {
+        "street": "Street-level shop, Jiabaohui B.T.H, 629 Zhongjiang Road, Putuo",
+        "zh": "上海市普陀区中江路629号 嘉佰汇B.T.H 沿街商铺 San Pomodoro（GentleMaker同址）",
+        "hours": "Arrange fitting ahead; hours unconfirmed",
+        "phone": null,
+        "warning": null
+      },
+      "sources": [
+        {
+          "label": "Shared venue · Shoecare address coverage",
+          "url": "https://www.sohu.com/a/821532430_690845"
+        },
+        {
+          "label": "Amap · same-address 629 Zhongjiang Road campus",
+          "url": "https://ditu.amap.com/place/B0KD3RURVI"
+        }
+      ]
     }
   ],
   "targetedReview": {
@@ -1087,6 +1151,10 @@
       {
         "name": "INNERSECT",
         "reason": "Closed, as reported by the editor on 12 October 2026; not added to destinations or routes."
+      },
+      {
+        "name": "DOE — Hubin Road / Xintiandi",
+        "reason": "Branch closure confirmed by collector on 25 December 2026; remaining Tongren Road shop retained."
       }
     ]
   }

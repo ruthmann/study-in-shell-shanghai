@@ -495,7 +495,7 @@
     "coordNote": "Setinn-linked Google Maps address anchor; approximate on this schematic.",
     "sources": [
       {
-        "label": "Setinn: both Shanghai branches",
+        "label": "Setinn · published stockist listing (historic branches)",
         "url": "https://setinn.jp/stockist/"
       },
       {
@@ -509,35 +509,17 @@
     ]
   },
   {
-    "id": "doeh",
-    "name": "DOE — Hubin Road / Xintiandi",
-    "zh": "黄浦区湖滨路168号 L1-W09",
-    "addr": "L1-W09, 168 Hubin Rd, Huangpu · +86 21 5382 1689 · hours unconfirmed",
-    "cat": "local",
-    "lat": 31.22009,
-    "lon": 121.47753,
-    "note": "Shanghai streetwear and footwear stop for special runs and collaborations, most often sports shoes. A useful complement to the circuit’s traditional and artisanal shoemakers. Check the current release, size and branch allocation before a special trip.",
+    "id": "ziggy",
+    "name": "Ziggy Chen Depository 拙舖",
+    "zh": "上海市徐汇区太原路74号 ZIGGY CHEN 拙舖",
+    "cat": "benchmade",
+    "addr": "74 Taiyuan Road, Xuhui",
     "tags": [
-      "Special runs",
-      "Sports shoes",
-      "Collaborations"
+      "Ziggy Chen",
+      "Independent design",
+      "Artisanal footwear inquiries"
     ],
-    "evidence": "Special-run / predominantly sports-shoe focus: Editorial notes, 7 October. Branch address: Setinn and Goldwin stockist directories; phone: Goldwin. No specific current release is promised.",
-    "coordNote": "Setinn-linked Google Maps street anchor for Hubin Road; approximate, not the store entrance.",
-    "sources": [
-      {
-        "label": "Setinn: both Shanghai branches",
-        "url": "https://setinn.jp/stockist/"
-      },
-      {
-        "label": "Goldwin: addresses and phones",
-        "url": "https://www.goldwin-global.com/asia/stories/goldwin-japan-stories/"
-      },
-      {
-        "label": "Published map reference",
-        "url": "https://maps.app.goo.gl/XPp52PcvVoLrETQG8"
-      }
-    ]
+    "sources": []
   },
   {
     "id": "cmxt",
@@ -885,5 +867,33 @@
       "恒隆广场",
       "Italian footwear"
     ]
+  },
+  {
+    "id": "dreambox",
+    "name": "DREAMBOX 钧博",
+    "zh": "上海市徐汇区新乐路158号 DREAMBOX 钧博",
+    "cat": "heritage",
+    "addr": "158 Xinle Road, Xuhui",
+    "tags": [
+      "Stone-washed horsehide",
+      "Washed leather",
+      "Shell cordovan inquiries",
+      "Natural raw shell cordovan inquiry"
+    ],
+    "sources": []
+  },
+  {
+    "id": "sanpomodoro",
+    "name": "San Pomodoro",
+    "zh": "上海市普陀区中江路629号 嘉佰汇B.T.H 沿街商铺 San Pomodoro（GentleMaker同址）",
+    "cat": "benchmade",
+    "addr": "Street-level shop, Jiabaohui B.T.H, 629 Zhongjiang Road, Putuo",
+    "tags": [
+      "Zhou Ruoda",
+      "Women’s footwear",
+      "Men’s footwear",
+      "Custom / Goodyear-welted shoes"
+    ],
+    "sources": []
   }
 ]

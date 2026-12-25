@@ -18,15 +18,19 @@ Stop,Destination,English address,Chinese address,Latitude WGS84,Longitude WGS84,
 17,NOOS — One ITC,"L235-2, One ITC, 1901 Huashan Road, Xuhui",上海市徐汇区华山路1901号 One ITC L235-2,31.1996218,121.4334436,"Mall pin · One ITC, L235-2",2026-10-07,0
 18,Frank's Store,"229 Harbin Road, Hongkou",上海市虹口区哈尔滨路229号,31.2582789,121.4858521,Mapped shop · No. 229 Harbin Road,2026-10-07,201
 19,eth0s,"253 Jiashan Road, Xuhui",上海市徐汇区嘉善路253号,31.2096000,121.4556509,Mapped shop · No. 253 Jiashan Road,2026-10-07,484
-20,DOE — Tongren Road,"78 Tongren Road, Jing’an",上海市静安区铜仁路78号,31.2254409,121.4467013,Mapped shop · No. 78 Tongren Road,2026-10-07,485
-21,DOE — Hubin Road / Xintiandi,"L1-W09, 168 Hubin Road, Huangpu",上海市黄浦区湖滨路168号 L1-W09,31.2222489,121.4735589,"Mapped shop · L1-W09, Hubin Road",2026-10-07,447
+20,DOE — Tongren Road,"78 Tongren Road, Jing’an",上海市静安区铜仁路78号,31.2254409,121.4467013,Mapped shop · No. 78 Tongren Road,2026-12-25,485
+21,Ziggy Chen Depository 拙舖,"74 Taiyuan Road, Xuhui",上海市徐汇区太原路74号 ZIGGY CHEN 拙舖,31.2095339,121.4499203,Shared address anchor · 74 Taiyuan Road,2026-12-25,
 22,Culture Matters — Xintiandi Style,"B1, Xintiandi Style, 245 Madang Road, Huangpu",上海市黄浦区马当路245号 新天地时尚B1层,31.2199579,121.4707943,"Mapped shop · Xintiandi Style, B1",2026-10-12,
 23,JUICE — Julu Road,"832 Julu Road, near Changshu Road, Jing’an",上海市静安区巨鹿路832号，近常熟路,31.2210405,121.4447092,Mapped shop · No. 832 Julu Road,2026-10-12,
 24,Autumn Sonata,"74 Taiyuan Road, Xuhui",上海市徐汇区太原路74号,31.2095339,121.4499203,Mapped shop · No. 74 Taiyuan Road,2026-10-12,
 25,FLY Streetwear,"704 Changle Road, Shanghai · founder also listed No. 706 in 2023",上海市长乐路704号（2023年创始人访谈亦列706号；到访前请确认）,31.2197565,121.4481682,Address pin · 704 Changle Road,2026-10-13,
 26,NikeLab — Yanqing Road pop-up,"Reported pop-up: Yanqingfang, 122 Yanqing Road, Shanghai",上海市徐汇区延庆路122号 延庆坊（NikeLab临时店，出发前请确认）,31.2168164,121.4458551,"Venue pin · Yanqingfang, 122 Yanqing Road",2026-10-13,
 27,Mandom Bugs,"Rooms 216–217, Building 1, High Street Loft, 508 Jiashan Road, Xuhui",上海市徐汇区嘉善路508号 尚街LOFT 1号楼216–217室,31.206388945288925,121.45509624453814,Building 1 pin · confirm Room 216–217 access,2026-10-13,
-28,"Galeries Lafayette — ESTATE & shoe salon","2F, Galeries Lafayette, L+Mall, 899 Pudong South Road, Lujiazui, Pudong",上海市浦东新区浦东南路899号 陆家嘴中心L+Mall 老佛爷百货2层,31.2332300,121.5111800,"L+Mall building pin · Galeries Lafayette 2F",2026-10-16,
+28,Galeries Lafayette — ESTATE & shoe salon,"2F, Galeries Lafayette, L+Mall, 899 Pudong South Road, Lujiazui, Pudong",上海市浦东新区浦东南路899号 陆家嘴中心L+Mall 老佛爷百货2层,31.2332300,121.5111800,L+Mall building pin · Galeries Lafayette 2F,2026-10-16,
 29,Lottusse — Bicester Shanghai outlet,"2108 Taiqin Street, Bicester Shanghai, 88 Shendi East Road, Pudong",上海市浦东新区申迪东路88号 比斯特上海购物村泰琴街2108号,31.142101762975525,121.67389150977354,"Official boutique marker; outside central map, not plotted",2026-10-16,
-"32","Benzhou Bespoke 本舟定制","Room 112, 90-1 Nanyang Road (at Xikang Road), Jing’an","上海市静安区南阳路90-1号112室（西康路口） 本舟定制","","","Verified shop address · use Amap for directions","2026-12-16",""
-"33","Brunello Cucinelli — Plaza 66 B1","B1, Plaza 66 flagship (B150A / W101), 1266 Nanjing West Road, Jing’an","上海市静安区南京西路1266号 上海恒隆广场B1 Brunello Cucinelli（旗舰店 B150A / W101）","31.2297792","121.4487679","Shared Plaza 66 mall pin · head to B1","2026-12-16",""
+30,Danner — Pudong Kerry Parkside,"Level 1, Kerry Parkside, 1378 Huamu Road, Pudong",上海市浦东新区花木路1378号 浦东嘉里城1层,31.2147139,121.5593442,"Level 1 · shared Kerry Parkside mall location, not individual shop entrances",2026-10-28,
+31,CRISPI — Pudong Kerry Parkside,"Level 1, Kerry Parkside, 1378 Huamu Road, Pudong",上海市浦东新区花木路1378号 浦东嘉里城1层,31.2147139,121.5593442,"Level 1 · shared Kerry Parkside mall location, not individual shop entrances",2026-10-28,
+32,Benzhou Bespoke 本舟定制,"Room 112, 90-1 Nanyang Road (at Xikang Road), Jing’an",上海市静安区南阳路90-1号112室（西康路口） 本舟定制,,,Verified shop address · use Amap for directions,2026-12-16,
+33,Brunello Cucinelli — Plaza 66 B1,"B1, Plaza 66 flagship (B150A / W101), 1266 Nanjing West Road, Jing’an",上海市静安区南京西路1266号 上海恒隆广场B1 Brunello Cucinelli（旗舰店 B150A / W101）,31.2297792,121.4487679,Shared Plaza 66 mall pin · head to B1,2026-12-16,
+34,DREAMBOX 钧博,"158 Xinle Road, Xuhui",上海市徐汇区新乐路158号 DREAMBOX 钧博,,,Verified shop address · use Amap for directions,2026-12-25,
+35,San Pomodoro,"Street-level shop, Jiabaohui B.T.H, 629 Zhongjiang Road, Putuo",上海市普陀区中江路629号 嘉佰汇B.T.H 沿街商铺 San Pomodoro（GentleMaker同址）,31.2301051,121.3874021,Shared GentleMaker venue anchor · 629 Zhongjiang Road,2026-12-25,

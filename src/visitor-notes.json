@@ -19,7 +19,6 @@
   "fs": "Find the shop at 229 Harbin Road in Music Valley.",
   "eth": "The shop is at 253 Jiashan Road.",
   "doet": "The Tongren Road branch is at No. 78.",
-  "doeh": "Find the Hubin Road branch at 168 Hubin Road, unit L1-W09.",
   "cmxt": "Find Culture Matters on B1 of Xintiandi Style, 245 Madang Road. The pin marks the mapped shop inside the mall.",
   "juice": "The shop is at 832 Julu Road, near Changshu Road.",
   "autumn": "The shop is at 74 Taiyuan Road. Older Wuyuan Road listings refer to its former address.",
@@ -29,5 +28,8 @@
   "gl": "The pin marks the L+Mall building, not an entrance. The collector reports the shoe selection on Galeries Lafayette’s second floor; confirm the counter with the store directory.",
   "lottusse": "Outside this central-city map. Use the official boutique location or address directions for Bicester Shanghai; allow a separate trip.",
   "benzhou": "The shop address is published by Benzhou and distinct from the Jiading workshop. A precise map pin has not been verified.",
-  "cucinelli": "The map marks Plaza 66, not the boutique entrance. The brand’s mainland directory lists the flagship under B150A & W101; go to B1 for the shoe selection."
+  "cucinelli": "The map marks Plaza 66, not the boutique entrance. The brand’s mainland directory lists the flagship under B150A & W101; go to B1 for the shoe selection.",
+  "ziggy": "Shared address with Autumn Sonata; separate boutique profiles. Official address: No. 74 Taiyuan Road.",
+  "dreambox": "Official flagship address. Use Amap or Apple Maps to find the entrance; map point not verified.",
+  "sanpomodoro": "Same venue address as GentleMaker; arrange a fitting ahead of the visit."
 }

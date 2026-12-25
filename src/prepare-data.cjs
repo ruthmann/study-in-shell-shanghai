@@ -1,6 +1,9 @@
 const fs=require('fs');
 const shops=JSON.parse(fs.readFileSync('src/shops-original.json','utf8')).filter(s=>s.id!=='tk');
 const meta={
+ziggy:['Ziggy Chen Depository','Xuhui · Taiyuan Road','Independent Chinese design & footwear inquiries','', 'Official listing: daily 13:00–21:00'],
+dreambox:['DREAMBOX','Xuhui · Xinle Road','Washed leather footwear','', 'Confirm current boutique hours'],
+sanpomodoro:['San Pomodoro','Putuo · Changfeng','Men’s & women’s shoemaking','', 'Arrange fitting ahead'],
 benzhou:["Benzhou Bespoke","Jing’an · Nanyang Road","Shanghai custom shoemaking","A streetfront fitting shop for a Shanghai shoemaker founded in 1999. Compare leather swatches and sample shoes, and ask about standard-size made-to-order versus measured bespoke and its fitting process. The shoemaking workshop is a separate address in Jiading; also listed in Factory history.","Listed 09:30–21:00; confirm fitting availability"],
 cucinelli:["Brunello Cucinelli","Jing’an · Plaza 66 B1","Italian footwear · strongest selection on B1","Go to the B1 section of the Plaza 66 flagship. This is the branch the collector singles out for the depth, size range and quality of its shoe selection. Compare the footwear in person and confirm your size before making a dedicated trip. Pair it with John Lobb in the same mall.","Confirm current boutique hours in the store directory"],
 danner:["Danner — Pudong Kerry Parkside", "Pudong · Huamu", "American hiking & everyday boots", "An American bootmaking stop on Level 1 of Pudong Kerry Parkside, distinct from Jing’an Kerry Centre. Pudong’s September 2026 coverage confirms Danner among the mall’s new outdoor tenants. Visit for hiking and everyday boots, compare fit and construction, and ask which models are carried here; the international brand catalogue is not a local stock list. Pair the visit with CRISPI in the same mall.", "Store hours unconfirmed; check with the mall"],
@@ -85,7 +88,7 @@ shops.find(s=>s.id==='rb').strap='Special collaborations & contemporary footwear
 shops.find(s=>s.id==='jl').tags=['John Lobb','Shoe care','Recrafting'];
 shops.find(s=>s.id==='bj').tags.push('Gaziano & Girling MTO');
 shops.find(s=>s.id==='fy').tags.push('Custom painting','In-house artists');
-shops.find(s=>s.id==='gm').tags=['Zhou Ruoda','San Pomodoro','Women’s custom Goodyear-welted shoes','Songs of Love and Hate','Bespoke'];
+shops.find(s=>s.id==='gm').tags=['Shoe care','Repair','Restoration','Songs of Love and Hate'];
 const rl=shops.find(s=>s.id==='rl');
 rl.selection=rl.selection.slice(0,2);
 shops.find(s=>s.id==='rl2').selection=shops.find(s=>s.id==='rl2').selection.slice(0,1);
@@ -121,5 +124,7 @@ shops.find(s=>s.id==='eth').selection=[
 const profileLinks=JSON.parse(fs.readFileSync('src/profile-links.json','utf8'));
 const profileAccounts=JSON.parse(fs.readFileSync('src/profile-accounts.json','utf8'));
 for(const s of shops){s.profileLinks=profileLinks[s.id]||[];s.profileAccounts=profileAccounts[s.id]||[];}
+const womenFootwear=JSON.parse(fs.readFileSync('src/women-footwear.json','utf8'));
+for(const s of shops){if(womenFootwear[s.id]){s.womenFootwear=womenFootwear[s.id];if(s.womenFootwear.source&&!s.sources.some(x=>x.url===s.womenFootwear.source.url))s.sources.push(s.womenFootwear.source);}}
 fs.writeFileSync('src/data.json',JSON.stringify({shops,factories,routes}));
 console.log('Prepared',shops.length,'shops,',factories.length,'factory records;',factories.filter(f=>f.lat).length,'factory anchors');

@@ -5,7 +5,7 @@
     "name": "Central Shanghai",
     "area": "Jing’an → Julu & Changle → Wulumuqi → Taiyuan → Jiashan",
     "time": "A full-day circuit · choose shorter sections",
-    "description": "The master central circuit: classic shoemaking, specialist boots, sneakers and the avant-garde. Begin at Classic Works, work through Plaza 66 and Kerry Centre, then visit JUICE and Industrial Co. on Julu Road and continue through Changle to the Wulumuqi corridor. Visit Autumn Sonata on Taiyuan Road after La Maison, then visit eth0s and finish at Mandom Bugs on Jiashan Road. One DOE and one NOOS anchor the route.",
+    "description": "The master central circuit: classic shoemaking, specialist boots, sneakers and the avant-garde. Begin at Classic Works, work through Plaza 66 and Kerry Centre, then visit JUICE and Industrial Co. on Julu Road and continue through Changle to the Wulumuqi corridor. Visit DREAMBOX on Xinle Road, and Autumn Sonata and Ziggy Chen Depository on Taiyuan Road after La Maison, then visit eth0s and finish at Mandom Bugs on Jiashan Road. One DOE and one NOOS anchor the route.",
     "ids": [
       "cw",
       "jl",
@@ -18,10 +18,12 @@
       "ic",
       "rr",
       "bj",
+      "dreambox",
       "ro",
       "fy",
       "lm",
       "autumn",
+      "ziggy",
       "eth",
       "mandom"
     ],
@@ -38,10 +40,9 @@
     "name": "The Bund & across the river",
     "area": "Xintiandi → The Bund → Hongkou → Shipyard 1862 → Lujiazui",
     "time": "Allow a generous afternoon · include transfers",
-    "description": "Begin at Culture Matters, DOE and Rivets around Xintiandi. Follow the Bund to Ralph Lauren at the Peninsula Arcade, continue north to Frank’s Store in Hongkou, then cross the Huangpu to MEDALLION at Shipyard 1862. Finish with a second-floor multi-brand shoe comparison at Galeries Lafayette in L+Mall, Lujiazui.",
+    "description": "Begin at Culture Matters and Rivets around Xintiandi. Follow the Bund to Ralph Lauren at the Peninsula Arcade, continue north to Frank’s Store in Hongkou, then cross the Huangpu to MEDALLION at Shipyard 1862. Finish with a second-floor multi-brand shoe comparison at Galeries Lafayette in L+Mall, Lujiazui.",
     "ids": [
       "cmxt",
-      "doeh",
       "rv",
       "rl2",
       "fs",
@@ -49,7 +50,7 @@
       "gl"
     ],
     "optional": [],
-    "note": "Choose this Culture Matters branch or stop 8 on the central circuit if one Feiyue visit is enough. DOE is at L1-W09, 168 Hubin Road; Rivets is at L256, 2F, Building D, 111 Ji’an Road. Allow travel time between neighborhoods and use a taxi or metro for the river crossing. Frank’s Store lists a daily 18:00 closing time; confirm this and MEDALLION’s visiting hours before setting out. The dashed line shows visit order, not a walking route across the river. Galeries Lafayette is on 2F of L+Mall, 899 Pudong South Road. The collector reports seeing Church’s, Cheaney, Loake, Barker, Sanders and Officine Creative. Confirm current models and sizes before visiting."
+    "note": "Choose this Culture Matters branch or stop 8 on the central circuit if one Feiyue visit is enough. Rivets is at L256, 2F, Building D, 111 Ji’an Road. Allow travel time between neighborhoods and use a taxi or metro for the river crossing. Frank’s Store lists a daily 18:00 closing time; confirm this and MEDALLION’s visiting hours before setting out. The dashed line shows visit order, not a walking route across the river. Galeries Lafayette is on 2F of L+Mall, 899 Pudong South Road. The collector reports seeing Church’s, Cheaney, Loake, Barker, Sanders and Officine Creative. Confirm current models and sizes before visiting."
   },
   {
     "id": "west",
@@ -57,11 +58,12 @@
     "name": "Westward: design & craft",
     "area": "Taikoo Hui → Yongyuan Road → Changfeng, Putuo",
     "time": "An afternoon westward · arrange GentleMaker ahead",
-    "description": "Begin centrally at Radiance Blue in Taikoo Hui, then head west to PANE for Shanghai sneaker design. Continue to GentleMaker in Changfeng for care, repair, restoration or a conversation about commissioning a pair.",
+    "description": "Begin centrally at Radiance Blue in Taikoo Hui, then head west to PANE for Shanghai sneaker design. Continue to GentleMaker in Changfeng for care, repair, restoration or a conversation about commissioning a pair. San Pomodoro shares the GentleMaker address and offers men’s and women’s footwear.",
     "ids": [
       "rb",
       "pn",
-      "gm"
+      "gm",
+      "sanpomodoro"
     ],
     "optional": [],
     "note": "Radiance Blue is at unit L278 on the second floor of Taikoo Hui; PANE is at 22 Yongyuan Road. Plan a taxi or transit leg from PANE to GentleMaker at 629 Zhongjiang Road. Confirm the GentleMaker visit ahead and send photographs if you want to discuss repairs or a commission. Leave time for the work you want to discuss."
@@ -83,11 +85,10 @@
       "eth"
     ],
     "optional": [
-      "doeh",
       "cmxt"
     ],
-    "optionalTitle": "Xintiandi alternatives: DOE & Culture Matters",
-    "optionalNote": "Use DOE on Hubin Road and Culture Matters at Xintiandi Style instead of the Tongren and Wulumuqi branches if that neighborhood suits your day. Save route includes the central branches; save these alternatives separately and remove the branches you replace from My circuit.",
+    "optionalTitle": "Xintiandi alternative: Culture Matters",
+    "optionalNote": "Use Culture Matters at Xintiandi Style rather than the Wulumuqi branch if that neighborhood suits your day. DOE remains on Tongren Road.",
     "note": "Seven core stops, with address or venue pins. FLY is anchored at the mapped 704 Changle Road address; confirm its current entrance and operation. NikeLab is pinned to Yanqingfang at 122 Yanqing Road, its reported temporary venue; confirm the pop-up’s unit, operation and end date. The former X158 address is not a destination on this circuit. Customization, hours, appointments, releases and sizes must be confirmed directly; no customization service is promised. Choose three or four stops and allow transfers between neighborhoods."
   }
 ]

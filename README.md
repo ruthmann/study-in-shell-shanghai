@@ -73,3 +73,7 @@ Removed the three excluded watchlist names and incidental mentions. They were ne
 `site/seattle/` builds `/seattle/` with five destinations, three circuits, searchable pre-rendered profiles, separate browser-local saves and the shared tap-only location control. Official store pages are linked in each profile. US Census matched address-range coordinates are retained in `site/seattle/location-audit.json`; pins are approximate address anchors, not surveyed entrances. JK Boots Tukwila is explicitly call-first because its official opening notices conflict. Optional Danner Woodinville is deferred pending official location verification. Brand catalogs do not guarantee Seattle floor stock.
 
 Run `node tests/seattle.cjs` after `node build-site.cjs`, alongside the existing location and geolocation tests. Existing Shanghai and New York datasets are unchanged; cross-city navigation is additive.
+
+## Shanghai revision, 25 December 2026
+
+35 active destinations. Removed DOE Hubin Road after confirmed closure; DOE Tongren remains. Ziggy Chen Depository and Autumn Sonata have independent profiles using the same Taiyuan Road address anchor. San Pomodoro and GentleMaker likewise share a venue anchor. DREAMBOX’s official Xinle Road address is directory-only until the pin is verified. Sources for women’s footwear are stored in src/women-footwear.json; the browse filter includes documented ranges and separately marked confirm-first leads. This is not live stock or size availability.

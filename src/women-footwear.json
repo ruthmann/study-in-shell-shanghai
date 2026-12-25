@@ -1,0 +1,143 @@
+{
+  "sanpomodoro": {
+    "status": "documented",
+    "note": "Men’s and women’s shoes, including custom Goodyear-welted footwear; arrange a fitting. Direct visit information.",
+    "source": null
+  },
+  "benzhou": {
+    "status": "documented",
+    "note": "Women’s shoes and boots are listed in the maker’s custom footwear catalogue; arrange a fitting.",
+    "source": {
+      "label": "Benzhou · women’s footwear",
+      "url": "https://www.benzhoubespoke.com/zh/commodity/ws/"
+    }
+  },
+  "pn": {
+    "status": "documented",
+    "note": "Dedicated women’s sneaker models and sizes starting at EU 35 are shown by PANE. Confirm the specific model and size at Yongyuan Road.",
+    "source": {
+      "label": "PANE · women’s sneaker sizing",
+      "url": "https://panesneakers.com/collections/women-s-light-training-nogi/products/pane-light-training-nogi-women-s-shoes-blewit"
+    }
+  },
+  "dreambox": {
+    "status": "documented",
+    "note": "Maker lists women’s washed leather shoes and unisex sandals; confirm Shanghai stock and size.",
+    "source": {
+      "label": "DREAMBOX · women’s collection",
+      "url": "https://dreamboxshoes.com/en/collections/%EC%97%AC%EC%84%B1%ED%99%94"
+    }
+  },
+  "lottusse": {
+    "status": "documented",
+    "note": "Mall’s own Lottusse description includes women’s heels and unisex footwear. Confirm outlet stock.",
+    "source": {
+      "label": "Bicester Shanghai · women’s and unisex footwear",
+      "url": "https://sh.thebicestercollection.cn/brands/lottusse"
+    }
+  },
+  "autumn": {
+    "status": "documented",
+    "note": "Historically a womenswear-led select shop with artisanal shoe brands. Confirm present collection and local sizes.",
+    "source": {
+      "label": "Autumn Sonata · store profile",
+      "url": "https://www.sohu.com/a/433702980_663226"
+    }
+  },
+  "fy": {
+    "status": "ask",
+    "note": "Feiyue canvas shoes are a unisex-size lead; check the particular Shanghai branch for smaller sizes and models.",
+    "source": {
+      "label": "DAFU · Feiyue model",
+      "url": "https://dafuhongkong.com/product/965/DAFU-%7C-Feiyue-2024-Blue-LO"
+    }
+  },
+  "cmxt": {
+    "status": "ask",
+    "note": "Feiyue canvas shoes are a unisex-size lead; check the particular Shanghai branch for smaller sizes and models.",
+    "source": {
+      "label": "DAFU · Feiyue model",
+      "url": "https://dafuhongkong.com/product/965/DAFU-%7C-Feiyue-2024-Blue-LO"
+    }
+  },
+  "ziggy": {
+    "status": "ask",
+    "note": "The official site lists a women’s collection; specific women’s shoe availability at the Depository has not been verified.",
+    "source": {
+      "label": "Ziggy Chen · women’s collection",
+      "url": "https://ziggychen.com/collections/womens"
+    }
+  },
+  "cucinelli": {
+    "status": "ask",
+    "note": "The brand has women’s collections at Plaza 66; women’s footwear availability on B1 has not been verified.",
+    "source": {
+      "label": "Cucinelli · Plaza 66 boutique",
+      "url": "https://shop.brunellocucinelli.com/en-ie/shanghai-plaza-785.html"
+    }
+  },
+  "danner": {
+    "status": "ask",
+    "note": "Danner makes dedicated women’s hiking and leisure footwear; check what the Pudong branch stocks.",
+    "source": {
+      "label": "Danner · women’s footwear",
+      "url": "https://www.danner.com/women"
+    }
+  },
+  "crispi": {
+    "status": "ask",
+    "note": "CRISPI publishes women’s sizing for outdoor models; check Pudong selection.",
+    "source": {
+      "label": "CRISPI · women’s size scale",
+      "url": "https://www.crispi.it/en/shop-online/product/monaco-premium-gtx_LW5710%7CAN0135146--/6600"
+    }
+  },
+  "gl": {
+    "status": "ask",
+    "note": "The department store historically offered designer women’s shoes; current floor and the ESTATE concession’s women’s selection need confirmation.",
+    "source": {
+      "label": "Galeries Lafayette · original store profile",
+      "url": "https://www.timeoutshanghai.com/features/Blog-Shopping/65963/French-department-store-Galeries-Lafayette-has-a-plush-new-Shanghai-flagship.html"
+    }
+  },
+  "eth": {
+    "status": "ask",
+    "note": "GUIDI makes women’s shoes; enquire about the specific local shoe selection and sizes.",
+    "source": {
+      "label": "GUIDI · women’s shoes",
+      "url": "https://guidi.it/collections/shoes"
+    }
+  },
+  "no": {
+    "status": "ask",
+    "note": "Crockett & Jones has women’s welted models; ask whether the NOOS branch can show or order them.",
+    "source": {
+      "label": "Crockett & Jones · women’s collection",
+      "url": "https://www.crockettandjones.com/collections/all-womens-styles"
+    }
+  },
+  "no2": {
+    "status": "ask",
+    "note": "Crockett & Jones has women’s welted models; ask whether the NOOS branch can show or order them.",
+    "source": {
+      "label": "Crockett & Jones · women’s collection",
+      "url": "https://www.crockettandjones.com/collections/all-womens-styles"
+    }
+  },
+  "ic": {
+    "status": "ask",
+    "note": "Paraboot offers women’s shoes; ask Industrial Co. whether it carries those models and sizes.",
+    "source": {
+      "label": "Paraboot · women’s collection",
+      "url": "https://www.paraboot.com/en/women/"
+    }
+  },
+  "doet": {
+    "status": "ask",
+    "note": "DOE is primarily a menswear/streetwear destination; ask about smaller sneaker sizes rather than assume women’s stock.",
+    "source": {
+      "label": "DOE · store profile",
+      "url": "https://silverkris.singaporeair.com/guide/china/pvg/shop-shanghai/doe/"
+    }
+  }
+}
